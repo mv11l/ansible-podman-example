@@ -1,0 +1,44 @@
+version: "3.9"
+
+services:
+  noble1:
+    build: .
+    container_name: noble1
+    hostname: noble1
+    command: sleep infinity
+    tty: true
+
+  noble2:
+    build: .
+    container_name: noble2
+    hostname: noble2
+    command: sleep infinity
+    tty: true
+
+  noble3:
+    build: .
+    container_name: noble3
+    hostname: noble3
+    command: sleep infinity
+    tty: true
+
+  noble4:
+    build: .
+    container_name: noble4
+    hostname: noble4
+    command: sleep infinity
+    tty: true
+
+  noble5:
+    build: .
+    container_name: noble5
+    hostname: noble5
+    command: sleep infinity
+    tty: true
+
+  noble6:
+    build: .
+    container_name: noble6
+    hostname: noble6
+    command: sleep infinity
+    tty: true

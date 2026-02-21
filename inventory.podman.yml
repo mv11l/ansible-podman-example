@@ -1,0 +1,5 @@
+plugin: containers.podman.podman_containers
+strict: false
+filters:
+  label:
+    io.podman.compose.project: default
